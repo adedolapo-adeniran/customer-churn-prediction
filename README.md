@@ -31,11 +31,11 @@ can be targeted effectively.
 
 
 ## Tech Stack
-Python 3.11 · pandas · scikit-learn · XGBoost · LightGBM
+Python 3.11 · pandas · scikit-learn · XGBoost · LightGBM ·
 matplotlib · seaborn · Jupyter
 
 ## Key Findings
-- tenure is the strongest predictor of churn
+- Tenure is the strongest predictor of churn
 - Month-to-month customers churn at 3× the rate of
   annual contract customers
 - Customers with higher monthly charges are likely to churn
